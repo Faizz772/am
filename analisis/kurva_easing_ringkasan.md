@@ -1,0 +1,186 @@
+# Ringkasan Kurva / Easing (Hasil Temuan Lokal)
+
+## Kesimpulan
+- Tidak ditemukan file data kurva/bezier terpisah sebagai aset yang dapat diedit langsung.
+- Yang ada: ikon/UI kurva & easing di `res/drawable/`, interpolator Material di `res/interpolator-v21/`, video tutorial, dan nama class di `.dex`.
+
+## Drawable Terkait Curve/Easing (`res/drawable`)
+Total: 41 file
+- `ac_ic_anim_curve.xml`
+- `ac_ic_vertex_curved.xml`
+- `easing_tab_cue.xml`
+- `ic_advanced_easingcurve.xml`
+- `ic_advanced_easingcurve.xml`
+- `ic_animate_curve.xml`
+- `ic_curve_asymmetric.xml`
+- `ic_curve_ease_in.xml`
+- `ic_curve_ease_in_out.xml`
+- `ic_curve_ease_out.xml`
+- `ic_curve_in_ctrl_point.xml`
+- `ic_curve_in_ctrl_point_add.xml`
+- `ic_curve_in_ctrl_point_delete.xml`
+- `ic_curve_linear.xml`
+- `ic_curve_mirror.xml`
+- `ic_curve_out_ctrl_point.xml`
+- `ic_curve_out_ctrl_point_add.xml`
+- `ic_curve_out_ctrl_point_delete.xml`
+- `ic_curve_separate.xml`
+- `ic_curve_straight.xml`
+- `ic_easing_bezier_easein.xml`
+- `ic_easing_bezier_easeinout.xml`
+- `ic_easing_bezier_easeout.xml`
+- `ic_easing_bouncein.xml`
+- `ic_easing_bounceout.xml`
+- `ic_easing_custom.xml`
+- `ic_easing_elastic_in.xml`
+- `ic_easing_elastic_out.xml`
+- `ic_easing_jitter.xml`
+- `ic_easing_linear.xml`
+- `ic_easing_oscillate.xml`
+- `ic_easing_random.xml`
+- `ic_easing_repeat.xml`
+- `ic_easing_stairbounce.xml`
+- `ic_easing_stairstep.xml`
+- `selectable_easing_option_bg.xml`
+- `selectable_easing_tab_bg.xml`
+- `selector_next_easingcurve.xml`
+- `selector_next_easingcurve.xml`
+- `selector_prev_easingcurve.xml`
+- `selector_prev_easingcurve.xml`
+
+## Interpolator XML (`res/interpolator*`)
+Total: 18 file
+- `res/interpolator-v21/m3_sys_motion_easing_emphasized.xml`
+- `res/interpolator-v21/m3_sys_motion_easing_emphasized_accelerate.xml`
+- `res/interpolator-v21/m3_sys_motion_easing_emphasized_decelerate.xml`
+- `res/interpolator-v21/m3_sys_motion_easing_linear.xml`
+- `res/interpolator-v21/m3_sys_motion_easing_standard.xml`
+- `res/interpolator-v21/m3_sys_motion_easing_standard_accelerate.xml`
+- `res/interpolator-v21/m3_sys_motion_easing_standard_decelerate.xml`
+- `res/interpolator-v21/mtrl_fast_out_linear_in.xml`
+- `res/interpolator-v21/mtrl_fast_out_slow_in.xml`
+- `res/interpolator-v21/mtrl_linear_out_slow_in.xml`
+- `res/interpolator/btn_checkbox_checked_mtrl_animation_interpolator_0.xml`
+- `res/interpolator/btn_checkbox_checked_mtrl_animation_interpolator_1.xml`
+- `res/interpolator/btn_checkbox_unchecked_mtrl_animation_interpolator_0.xml`
+- `res/interpolator/btn_checkbox_unchecked_mtrl_animation_interpolator_1.xml`
+- `res/interpolator/btn_radio_to_off_mtrl_animation_interpolator_0.xml`
+- `res/interpolator/btn_radio_to_on_mtrl_animation_interpolator_0.xml`
+- `res/interpolator/fast_out_slow_in.xml`
+- `res/interpolator/mtrl_linear.xml`
+
+## Raw Media Terkait
+- `t_next_easingcurve_720_2.mp4` (1093139 bytes)
+- `t_next_easingcurve_720_2.mp4` (1093139 bytes)
+
+## Nama Class/String Terkait Easing/Bezier di DEX (sampel terfilter)
+Total string cocok (mentah): 249; ditampilkan: 105
+- `!EasingLegacyAccelerateCubicBezier`
+- `!EasingLegacyDecelerateCubicBezier`
+- `#EasingStandardAccelerateCubicBezier`
+- `#EasingStandardDecelerateCubicBezier`
+- `$getEasingLegacyAccelerateCubicBezier`
+- `$getEasingLegacyDecelerateCubicBezier`
+- `%EasingEmphasizedAccelerateCubicBezier`
+- `%EasingEmphasizedDecelerateCubicBezier`
+- `&getEasingStandardAccelerateCubicBezier`
+- `&getEasingStandardDecelerateCubicBezier`
+- `(Ljava/lang/Object;FLcom/alightcreative/app/motion/easing/Easing;Lcom/alightcreative/app/motion/scene/Smoothing;)Lcom/alightcreative/app/motion/scene/Keyframe;`
+- `(getEasingEmphasizedAccelerateCubicBezier`
+- `+ 1 Bezier.kt`
+- `+ 1 BounceEasing.kt`
+- `+ 1 CubicBezierEasing.kt`
+- `+ 1 CyclicEasing.kt`
+- `+ 1 Easing.kt`
+- `+ 1 EasingCurveView.kt`
+- `+ 1 PathEasing.kt`
+- `+ 1 RepeatEasing.kt`
+- `+ 1 ReversedEasing.kt`
+- `+ 2 Bezier.kt`
+- `+Lcom/alightcreative/widget/EasingCurveView;`
+- `-Lcom/alightcreative/app/motion/easing/Easing;`
+- `-Lcom/alightcreative/widget/EasingCurveView$j;`
+- `-Lcom/alightcreative/widget/EasingCurveView$n;`
+- `.Lcom/alightcreative/widget/EasingCurveView$Ml;`
+- `.Lcom/alightcreative/widget/EasingCurveView$w6;`
+- `/()Lcom/alightcreative/app/motion/easing/Easing;`
+- `/Lcom/alightcreative/app/motion/easing/EasingKt;`
+- `/Lcom/alightcreative/widget/EasingCurveView$I28;`
+- `0(Lcom/alightcreative/app/motion/easing/Easing;)V`
+- `0(Lcom/alightcreative/app/motion/easing/Easing;)Z`
+- `1Lcom/alightcreative/app/motion/easing/StepEasing;`
+- `2Lcom/alightcreative/app/motion/easing/HandleStyle;`
+- `3()Lcom/alightcreative/app/motion/easing/StepEasing;`
+- `3Landroidx/compose/animation/core/CubicBezierEasing;`
+- `3Lcom/alightcreative/app/motion/easing/BounceEasing;`
+- `3Lcom/alightcreative/app/motion/easing/CyclicEasing;`
+- `3Lcom/alightcreative/app/motion/easing/EasingHandle;`
+- `3Lcom/alightcreative/app/motion/easing/LinearEasing;`
+- `3Lcom/alightcreative/app/motion/easing/RandomEasing;`
+- `4()Lcom/alightcreative/app/motion/easing/HandleStyle;`
+- `4Lcom/alightcreative/app/motion/easing/EasingUtilsKt;`
+- `4Lcom/alightcreative/app/motion/easing/ElasticEasing;`
+- `4[Lcom/alightcreative/app/motion/easing/EasingHandle;`
+- `5()Landroidx/compose/animation/core/CubicBezierEasing;`
+- `5()Lcom/alightcreative/app/motion/easing/BounceEasing;`
+- `5()Lcom/alightcreative/app/motion/easing/CyclicEasing;`
+- `5()Lcom/alightcreative/app/motion/easing/RandomEasing;`
+- `5Lcom/alightcreative/app/motion/easing/ReversedEasing;`
+- `6()Lcom/alightcreative/app/motion/easing/ElasticEasing;`
+- `7Lcom/alightcreative/app/motion/easing/SplittableEasing;`
+- `8Lcom/alightcreative/app/motion/easing/CubicBezierEasing;`
+- `8Lcom/alightcreative/app/motion/easing/ElasticStepEasing;`
+- `8getEasing()Lcom/alightcreative/app/motion/easing/Easing;`
+- `9Lcom/alightcreative/app/motion/easing/SplittableEasingKt;`
+- `:()Lcom/alightcreative/app/motion/easing/CubicBezierEasing;`
+- `:()Lcom/alightcreative/app/motion/easing/ElasticStepEasing;`
+- `;Lcom/alightcreative/app/motion/easing/StepEasing$Companion;`
+- `;Lcom/alightcreative/app/motion/scene/repeat/RepeatEasingKt;`
+- `=Lcom/alightcreative/app/motion/easing/BounceEasing$Companion;`
+- `=Lcom/alightcreative/app/motion/easing/CyclicEasing$Companion;`
+- `=Lcom/alightcreative/app/motion/easing/RandomEasing$Companion;`
+- `>Lcom/alightcreative/app/motion/easing/ElasticEasing$Companion;`
+- `BLcom/alightcreative/app/motion/easing/CubicBezierEasing$Companion;`
+- `BLcom/alightcreative/app/motion/easing/ElasticStepEasing$Companion;`
+- `Bezier.kt`
+- `BounceEasing.kt`
+- `CubicBezier`
+- `CubicBezierEasing(a=`
+- `CubicBezierEasing(p1x=`
+- `CubicBezierEasing.kt`
+- `CyclicEasing.kt`
+- `Easing.kt`
+- `EasingCurveView.kt`
+- `EasingEmphasizedCubicBezier`
+- `EasingLegacyCubicBezier`
+- `EasingLinearCubicBezier`
+- `EasingStandardCubicBezier`
+- `F(Landroid/app/Activity;Lcom/alightcreative/app/motion/easing/Easing;)V`
+- `FParameters to CubicBezierEasing cannot be NaN. Actual parameters are:`
+- `NSpeed keyframes cannot have easing different than Linear or CubicBezierEasing.`
+- `PathEasing.kt`
+- `Pnull cannot be cast to non-null type com.alightcreative.app.motion.easing.Easing`
+- `RepeatEasing.kt`
+- `ReversedEasing.kt`
+- `\(Lcom/alightcreative/app/motion/easing/Easing;)Lcom/alightcreative/app/motion/easing/Easing;`
+- `androidx/compose/animation/core/CubicBezierEasing`
+- `com/alightcreative/app/motion/easing/BounceEasing`
+- `com/alightcreative/app/motion/easing/CubicBezierEasing$Companion`
+- `com/alightcreative/app/motion/easing/CyclicEasing`
+- `com/alightcreative/app/motion/easing/EasingKt`
+- `com/alightcreative/app/motion/easing/EasingUtilsKt`
+- `com/alightcreative/app/motion/easing/ReversedEasing`
+- `com/alightcreative/app/motion/scene/repeat/RepeatEasingKt`
+- `com/alightcreative/widget/EasingCurveView`
+- `cubicBezier`
+- `easingCurve`
+- `easingCurveButton`
+- `getEasingLegacyCubicBezier`
+- `getEasingStandardCubicBezier`
+- `p(Lcom/alightcreative/app/motion/easing/SplittableEasing;)Lcom/alightcreative/app/motion/easing/SplittableEasing;`
+- `r(Ljava/lang/Object;FLcom/alightcreative/app/motion/easing/Easing;Lcom/alightcreative/app/motion/scene/Smoothing;)V`
+- `splitCubicBezierSegment`
+
+## Lokasi Data Runtime (bukan aset statis)
+- Definisi/logic easing kurva editor berada di bytecode `base/classes*.dex` (belum di-decompile di perangkat ini).
+- Nama class yang terdeteksi mengarah ke paket `com.alightcreative.app.motion.easing.*` dan widget `EasingCurveView`.

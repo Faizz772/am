@@ -1,0 +1,289 @@
+# Ringkasan Preset Effect
+
+## blur-presets.xml
+- Scene title: `blur-presets`
+- Jumlah elemen (shape/text/embed/image): 3
+- Jumlah keyframe (`<kf>`): 8
+- Jumlah pemakaian effect: 3 (unik: 3)
+- Effect yang dipakai:
+  - `com.alightcreative.effects.streaks-spin` × 1
+  - `com.alightcreative.effects.lensblur2` × 1
+  - `com.alightcreative.effects.streaks` × 1
+- Property yang dipakai (top): `alpha`×2, `amode`×2, `strength`×2, `angle`×1, `bias`×1, `radius`×1
+- Easing/keyframe curve (`e=`):
+  - `cubicBezier 0.5558544 0.0 1.0 1.0` × 1
+  - `cubicBezier 0.57266104 0.0 1.0 1.0` × 1
+
+## presets2021a.xml
+- Scene title: `Presets-210303 JJReview SYReview JJfinal`
+- Jumlah elemen (shape/text/embed/image): 63
+- Jumlah keyframe (`<kf>`): 172
+- Jumlah pemakaian effect: 62 (unik: 18)
+- Effect yang dipakai:
+  - `com.alightcreative.effects.grunge` × 9
+  - `com.alightcreative.effects.fillbehind` × 7
+  - `com.alightcreative.effects.extrude` × 5
+  - `com.alightcreative.effects.magnifybg` × 5
+  - `com.alightcreative.effects.ominoglass` × 5
+  - `com.alightcreative.effects.ominodiff` × 4
+  - `com.alightcreative.effects.transform` × 4
+  - `com.alightcreative.effects.lumastamper` × 4
+  - `com.alightcreative.effects.edgeglow` × 3
+  - `com.alightcreative.effects.electricedges` × 3
+  - `com.alightcreative.effects.energybeam` × 3
+  - `com.alightcreative.effects.smoothedges` × 2
+  - `com.alightcreative.effects.pagecurl` × 2
+  - `com.alightcreative.effects.chromakey-adv` × 2
+  - `com.alightcreative.effects.softglow` × 1
+  - `com.alightcreative.effects.darkglow` × 1
+  - `com.alightcreative.effects.lightglow` × 1
+  - `com.alightcreative.effects.repeat.echokf` × 1
+- Property yang dipakai (top): `size`×29, `strength`×23, `alpha`×11, `color2`×9, `blend`×8, `t1active`×8, `t3color`×8, `t3active`×8, `t3region`×8, `evolution`×8, `scale`×8, `angle`×7, `color`×7, `t3grain`×7, `gamma`×6
+- Easing/keyframe curve (`e=`):
+  - `cubicBezier 0.42 0.0 0.58 1.0` × 41
+  - `cubicBezier 0.0 0.57272726 0.58 1.0` × 7
+  - `cubicBezier 0.42 0.0 1.0 1.0` × 2
+  - `cubicBezier 0.0 0.0 0.58 1.0` × 2
+  - `cubicBezier 0.062169332 0.5742425 0.61507934 0.9348484` × 2
+  - `cubicBezier 0.48022404 0.0 1.0 1.0` × 1
+  - `cubicBezier 0.42927173 0.0 0.5021008 1.0` × 1
+  - `cubicBezier 0.4649735 0.0 0.9748677 0.7848486` × 1
+  - `cubicBezier 0.10650792 0.26363635 0.67126983 0.9909091` × 1
+  - `cubicBezier 0.18121696 0.25 0.4351852 0.9712121` × 1
+  - `cubicBezier 0.37698412 0.1818182 0.7572487 0.47878778` × 1
+  - `cubicBezier 0.08597886 0.48787883 0.58 1.0` × 1
+  - `cubicBezier 1.0 0.0 1.0 0.0` × 1
+  - `cubicBezier 0.6335979 0.0 0.67788357 0.57272726` × 1
+  - `cubicBezier 0.0 0.5787879 0.58 1.0` × 1
+  - `cubicBezier 0.42000002 0.0 1.0 0.42121208` × 1
+
+## presets2021b.xml
+- Scene title: `Presets-Doug JJReview SYReview JJfinal `
+- Jumlah elemen (shape/text/embed/image): 21
+- Jumlah keyframe (`<kf>`): 62
+- Jumlah pemakaian effect: 21 (unik: 7)
+- Effect yang dipakai:
+  - `com.alightcreative.effects.ring` × 4
+  - `com.alightcreative.effects.hollowbox` × 4
+  - `com.alightcreative.effects.pagecurl` × 3
+  - `com.alightcreative.effects.starpoly` × 3
+  - `com.alightcreative.effects.shapefield` × 3
+  - `com.alightcreative.effects.streakstrips` × 3
+  - `com.alightcreative.effects.contourstrips` × 1
+- Property yang dipakai (top): `size`×17, `orient`×6, `smooth`×4, `height`×4, `position`×4, `rotate`×4, `amount`×4, `angle`×4, `progress`×3, `pos`×3, `maskToLayer`×3, `outset`×3, `scale`×2, `thickness`×2, `alpha`×2
+- Easing/keyframe curve (`e=`):
+  - `cubicBezier 0.42 0.0 0.58 1.0` × 11
+  - `cubicBezier 0.0 0.0 0.0 1.0` × 3
+  - `cubicBezier 1.0 0.0 1.0 1.0` × 3
+  - `cubicBezier 0.0 0.0 0.58 1.0` × 1
+  - `cubicBezier 0.42 0.0 1.0 1.0` × 1
+  - `cubicBezier 0.0 0.6424246 0.9589947 0.89696956` × 1
+  - `cubicBezier 0.54301584 0.0 0.58 1.0` × 1
+
+## text-presets.xml
+- Scene title: `text-presets`
+- Jumlah elemen (shape/text/embed/image): 13
+- Jumlah keyframe (`<kf>`): 32
+- Jumlah pemakaian effect: 13 (unik: 6)
+- Effect yang dipakai:
+  - `com.alightcreative.effects.texttransform` × 5
+  - `com.alightcreative.effects.textrand` × 3
+  - `com.alightcreative.effects.counter` × 2
+  - `com.alightcreative.effects.textprogress` × 1
+  - `com.alightcreative.effects.textspacing` × 1
+  - `com.alightcreative.effects.timecode` × 1
+- Property yang dipakai (top): `end`×5, `scale`×4, `alpha`×4, `anchor`×4, `overlap`×4, `offset`×3, `amount`×3, `charset`×3, `start`×3, `preserveSpace`×2, `easeOut`×2, `angle`×2, `cursor`×1, `evo`×1, `letterspacing`×1
+- Easing/keyframe curve (`e=`):
+  - `cubicBezier 0.07850242 0.65909094 0.4311594 0.94772726` × 1
+  - `cubicBezier 0.09299517 0.24659091 0.3683575 0.80795455` × 1
+
+## v1-hexagon-presets.xml
+- Scene title: `v1 Hexagon Presets`
+- Jumlah elemen (shape/text/embed/image): 4
+- Jumlah keyframe (`<kf>`): 8
+- Jumlah pemakaian effect: 4 (unik: 2)
+- Effect yang dipakai:
+  - `com.alightcreative.effects.hexrotate` × 2
+  - `com.alightcreative.effects.hexshift` × 2
+- Property yang dipakai (top): `maskToLayer`×4, `rotate`×2, `strength`×2, `position`×1, `size`×1, `stretch`×1, `warpAngle`×1
+- Easing/keyframe curve (`e=`):
+  - `local cubicBezier 0.71531796 0.0 0.98066616 0.32915902` × 2
+  - `local cubicBezier 0.42 0.0 0.58 1.0` × 1
+  - `local cubicBezier 0.01999998 0.66999996 0.27999997 1.0` × 1
+
+## v2-colorandlight -presets.xml
+- Scene title: `v2-colorandlight -presets`
+- Jumlah elemen (shape/text/embed/image): 21
+- Jumlah keyframe (`<kf>`): 35
+- Jumlah pemakaian effect: 21 (unik: 12)
+- Effect yang dipakai:
+  - `com.alightcreative.effects.colortune2` × 3
+  - `com.alightcreative.effects.colorize` × 3
+  - `com.alightcreative.effects.colortemperature` × 2
+  - `com.alightcreative.fourcolorgradient` × 2
+  - `com.alightcreative.effects.threshold` × 2
+  - `com.alightcreative.effects.palettemap` × 2
+  - `com.alightcreative.gradientmap` × 2
+  - `com.alightcreative.effects.brightcont2` × 1
+  - `com.alightcreative.effects.exposure` × 1
+  - `com.alightcreative.replacecolor` × 1
+  - `com.alightcreative.effects.satvib` × 1
+  - `com.alightcreative.effects.rgbsep` × 1
+- Property yang dipakai (top): `color1`×5, `color2`×5, `gamma`×4, `offset`×4, `alpha`×4, `gain`×3, `lift`×3, `tint`×3, `color3`×3, `color4`×3, `feather`×3, `threshold`×3, `strength`×2, `temperature`×2, `offset1`×2
+- Easing/keyframe curve (`e=`):
+  - `cubicBezier 0.42 0.0 1.0 1.0` × 1
+  - `cubicBezier 0.0 0.0 0.58 1.0` × 1
+
+## v2-presets-drawing-edge-other-move-transform-partial.xml
+- Scene title: `v2 - Presets - Drawing &amp; Edge - Other - Move &amp; Transform Partial`
+- Jumlah elemen (shape/text/embed/image): 25
+- Jumlah keyframe (`<kf>`): 49
+- Jumlah pemakaian effect: 24 (unik: 13)
+- Effect yang dipakai:
+  - `com.alightcreative.effects.drawing.progress` × 4
+  - `com.alightcreative.contour` × 3
+  - `com.alightcreative.effects.channelmap` × 3
+  - `com.alightcreative.contourgrad` × 2
+  - `com.alightcreative.effects.roughenedges` × 2
+  - `com.alightcreative.effects.findedges` × 2
+  - `com.alightcreative.effects.channelmaphsv` × 2
+  - `com.alightcreative.effects.drawing.strokecolor` × 1
+  - `com.alightcreative.glow` × 1
+  - `com.alightcreative.effects.glowscan` × 1
+  - `com.alightcreative.effects.halftonelines` × 1
+  - `com.alightcreative.effects.halftonedots` × 1
+  - `com.alightcreative.effects.spin` × 1
+- Property yang dipakai (top): `color`×5, `width`×5, `offset`×4, `alpha`×4, `color1`×4, `color2`×4, `strength`×4, `end`×3, `start`×3, `phase`×3, `threshold`×3, `blue`×3, `green`×3, `red`×3, `count`×2
+- Easing/keyframe curve (`e=`):
+  - `cubicBezier 0.42 0.0 0.58 1.0` × 5
+  - `cubicBezier 0.0 0.0 0.58 1.0` × 3
+  - `cubicBezier 0.42 0.0 1.0 1.0` × 3
+
+## v3-3d-presets.xml
+- Scene title: `v3 3d-presets`
+- Jumlah elemen (shape/text/embed/image): 21
+- Jumlah keyframe (`<kf>`): 30
+- Jumlah pemakaian effect: 21 (unik: 13)
+- Effect yang dipakai:
+  - `com.alightcreative.effects.flip3` × 4
+  - `com.alightcreative.effects.plus` × 3
+  - `com.alightcreative.effects.box` × 2
+  - `com.alightcreative.effects.starprism` × 2
+  - `com.alightcreative.effects.torus` × 2
+  - `com.alightcreative.effects.cube2` × 1
+  - `com.alightcreative.effects.ellipsoid` × 1
+  - `com.alightcreative.effects.heart2` × 1
+  - `com.alightcreative.effects.hexprism` × 1
+  - `com.alightcreative.effects.octahedron` × 1
+  - `com.alightcreative.effects.pyramid` × 1
+  - `com.alightcreative.effects.spherize2` × 1
+  - `com.alightcreative.effects.tunnel` × 1
+- Property yang dipakai (top): `size`×13, `orient`×10, `smooth`×5, `height`×4, `angle`×4, `rotate`×3, `ratio`×2, `mirror`×1, `depth`×1, `flatten`×1, `axis`×1, `scale`×1, `shape`×1, `position`×1, `lightDir`×1
+- Easing/keyframe curve (`e=`):
+  - `cyclic 0.33643895 0.0 0.5 0.0 0.0` × 2
+  - `cyclic 0.1673568 0.0 0.5 0.0 0.0` × 1
+
+## v3-matte-mask-key-presets.xml
+- Scene title: `V3-Matte mask key-presets`
+- Jumlah elemen (shape/text/embed/image): 15
+- Jumlah keyframe (`<kf>`): 39
+- Jumlah pemakaian effect: 17 (unik: 5)
+- Effect yang dipakai:
+  - `com.alightcreative.effects.wipe2` × 6
+  - `com.alightcreative.effects.lumakey3` × 4
+  - `com.alightcreative.effects.radialwipe` × 3
+  - `com.alightcreative.effects.wipe` × 2
+  - `com.alightcreative.effects.chromakey` × 2
+- Property yang dipakai (top): `start`×6, `end`×6, `angle`×4, `progress`×3, `direction`×2, `lowThreshold`×2, `highThreshold`×2, `defringe`×2, `keyColor`×2, `threshold`×2, `repeatCount`×1
+- Easing/keyframe curve (`e=`):
+  - `cubicBezier 0.56145656 0.0 0.4665546 0.9888888` × 11
+  - `cubicBezier 0.42 0.0 0.58 1.0` × 4
+  - `cubicBezier 0.5712605 0.0 0.47635856 1.0` × 2
+  - `cubicBezier 0.5180392 0.0 0.4903641 1.0` × 1
+  - `cubicBezier 0.56985986 0.0 0.4287395 1.0` × 1
+  - `cubicBezier 0.4942297 0.102777734 0.9805603 0.548148` × 1
+
+## v3-opacity-visibility-presets.xml
+- Scene title: `V3-Opacity visibility -presets`
+- Jumlah elemen (shape/text/embed/image): 5
+- Jumlah keyframe (`<kf>`): 20
+- Jumlah pemakaian effect: 5 (unik: 2)
+- Effect yang dipakai:
+  - `com.alightcreative.effects.checkerdissolve2` × 3
+  - `com.alightcreative.effects.dissolve` × 2
+- Property yang dipakai (top): `amount`×5, `seed`×5, `fade`×3, `size`×3, `offset`×1, `stretch`×1
+- Easing/keyframe curve (`e=`):
+  - `cubicBezier 0.42 0.0 0.58 1.0` × 8
+  - `cubicBezier 0.57406163 0.0 0.44274512 1.0` × 2
+
+## v4-move-transform-presets.xml
+- Scene title: `v4 move-transform-presets`
+- Jumlah elemen (shape/text/embed/image): 27
+- Jumlah keyframe (`<kf>`): 46
+- Jumlah pemakaian effect: 26 (unik: 9)
+- Effect yang dipakai:
+  - `com.alightcreative.effects.shake2` × 6
+  - `com.alightcreative.effects.offset` × 5
+  - `com.alightcreative.effects.oscillate3` × 3
+  - `com.alightcreative.effects.pulsate2` × 3
+  - `com.alightcreative.effects.spin` × 3
+  - `com.alightcreative.effects.randomdisplace` × 2
+  - `com.alightcreative.effects.swing2` × 2
+  - `com.alightcreative.effect.movealongpath3` × 1
+  - `com.alightcreative.effects.stretch2` × 1
+- Property yang dipakai (top): `angle`×10, `mag`×10, `seed`×7, `slack`×6, `speed`×6, `offset`×5, `maxsize`×3, `minsize`×3, `rpm`×3, `freq`×2, `a1`×2, `a2`×2, `radius`×1, `progress`×1, `feather`×1
+- Easing/keyframe curve (`e=`):
+  - `cubicBezier 0.6618358 0.0 0.62198067 0.16363639` × 1
+  - `cubicBezier 0.3780193 0.8363636 0.33816424 1.0` × 1
+
+## v4-warp-presets.xml
+- Scene title: `V4-Warp-presets`
+- Jumlah elemen (shape/text/embed/image): 17
+- Jumlah keyframe (`<kf>`): 52
+- Jumlah pemakaian effect: 17 (unik: 9)
+- Effect yang dipakai:
+  - `com.alightcreative.effects.wavewarp2` × 3
+  - `com.alightcreative.effects.circularripple2` × 2
+  - `com.alightcreative.effects.tileshift2` × 2
+  - `com.alightcreative.effects.pinchbulgeinside` × 2
+  - `com.alightcreative.effects.stretchsegment` × 2
+  - `com.alightcreative.effects.turbulentdisplace3` × 2
+  - `com.alightcreative.effects.swirl4` × 2
+  - `com.alightcreative.effects.fractalwarp4` × 1
+  - `com.alightcreative.effects.kaleidoscope` × 1
+- Property yang dipakai (top): `strength`×8, `radius`×6, `phase`×5, `damping`×3, `dampingOrigin`×3, `size`×3, `offs`×3, `feather`×3, `angle`×3, `m2`×2, `octaves`×2, `parr`×2, `scale`×2, `smooth`×2, `stretch`×2
+- Easing/keyframe curve (`e=`):
+  - `cubicBezier 0.0 0.0 0.3377031 0.9916667` × 5
+  - `cubicBezier 0.42 0.0 1.0 1.0` × 5
+  - `cubicBezier 0.5530532 0.0 0.43714285 1.0` × 4
+  - `cubicBezier 0.0 0.675 0.49089634 1.0` × 2
+  - `cubicBezier 0.4788235 0.0 1.0 1.0` × 1
+
+## v7-procedural-presets.xml
+- Scene title: `v7-procedural-presets`
+- Jumlah elemen (shape/text/embed/image): 33
+- Jumlah keyframe (`<kf>`): 62
+- Jumlah pemakaian effect: 33 (unik: 18)
+- Effect yang dipakai:
+  - `com.alightcreative.effects.turbulence2` × 4
+  - `com.alightcreative.effects.hexarray` × 3
+  - `com.alightcreative.effects.blocknoise2` × 2
+  - `com.alightcreative.effects.checker2` × 2
+  - `com.alightcreative.effects.clouds3` × 2
+  - `com.alightcreative.effects.dots2` × 2
+  - `com.alightcreative.effects.ridges2` × 2
+  - `com.alightcreative.effects.radialrays` × 2
+  - `com.alightcreative.effects.ribbon` × 2
+  - `com.alightcreative.effects.simplestars2` × 2
+  - `com.alightcreative.effects.stripes` × 2
+  - `com.alightcreative.effects.voronoi2` × 2
+  - `com.alightcreative.effects.grid2` × 1
+  - `com.alightcreative.effects.irridescence2` × 1
+  - `com.alightcreative.effects.lensflare` × 1
+  - `com.alightcreative.effects.lightning` × 1
+  - `com.alightcreative.effects.noise3` × 1
+  - `com.alightcreative.effects.starfield3` × 1
+- Property yang dipakai (top): `size`×33, `blendMode`×6, `seed`×6, `phase`×5, `punchout`×4, `parr`×4, `feather`×4, `scale`×4, `color2`×4, `width`×4, `stretch`×3, `color`×3, `evolution`×3, `colorMode`×3, `lineWidth`×3
+- Easing/keyframe curve (`e=`):
+  - `cubicBezier 0.42 0.0 0.58 1.0` × 9
+
