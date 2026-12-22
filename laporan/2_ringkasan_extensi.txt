@@ -1,0 +1,56 @@
+RINGKASAN PER EKSTENSI (jumlah file | total bytes | ekstensi)
+2597	5514088	.xml
+801	27596144	.webp
+127	847	.version
+85	305772	.png
+81	432299	.proto
+74	48022	.kotlin_module
+48	4200	.properties
+42	7211743	(tanpa_extensi)
+21	11550	.frag
+20	15874475	.mp4
+17	2635456	.ttf
+16	53139808	.so
+13	9428129	.txt
+13	1342447	.json
+12	82777352	.dex
+7	29592	.kotlin_builtins
+5	2945722	.gif
+5	949	.vert
+4	200520000	.apk
+4	17969	.mf
+4	193035	.js
+3	1711172	.arsc
+3	816433	.html
+3	18148	.sf
+3	6510	.rsa
+2	82788	.gz
+2	1002857	.webm
+2	552773	.dll
+1	1733	.bin
+1	352	.list
+1	1074	.md
+1	120	.textproto
+1	59	.iwv
+1	111	.qj
+1	8	.managedchannelprovider
+1	7	.q
+1	35	.xo
+1	21	.s4
+1	91	.builtinsloader
+1	236	.externaloverridabilitycondition
+1	76789	.csv
+1	15046	.prof
+1	1468	.profm
+1	1952771	.zip
+1	13475	.jpg
+1	34	.binarypb
+
+RINGKASAN PER FOLDER APK UTAMA
+3849	base
+152	split_config.xxhdpi
+21	split_config.arm64_v8a
+6	split_config.in
+4	apks_asli
+
+TOTAL FILE (di luar folder LAPORAN): 4032
