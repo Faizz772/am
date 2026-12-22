@@ -5,11 +5,10 @@
 - Yang ada: ikon/UI kurva & easing di `res/drawable/`, interpolator Material di `res/interpolator-v21/`, video tutorial, dan nama class di `.dex`.
 
 ## Drawable Terkait Curve/Easing (`res/drawable`)
-Total: 41 file
+Total: 38 file unik
 - `ac_ic_anim_curve.xml`
 - `ac_ic_vertex_curved.xml`
 - `easing_tab_cue.xml`
-- `ic_advanced_easingcurve.xml`
 - `ic_advanced_easingcurve.xml`
 - `ic_animate_curve.xml`
 - `ic_curve_asymmetric.xml`
@@ -44,8 +43,6 @@ Total: 41 file
 - `selectable_easing_option_bg.xml`
 - `selectable_easing_tab_bg.xml`
 - `selector_next_easingcurve.xml`
-- `selector_next_easingcurve.xml`
-- `selector_prev_easingcurve.xml`
 - `selector_prev_easingcurve.xml`
 
 ## Interpolator XML (`res/interpolator*`)
@@ -70,7 +67,6 @@ Total: 18 file
 - `res/interpolator/mtrl_linear.xml`
 
 ## Raw Media Terkait
-- `t_next_easingcurve_720_2.mp4` (1093139 bytes)
 - `t_next_easingcurve_720_2.mp4` (1093139 bytes)
 
 ## Nama Class/String Terkait Easing/Bezier di DEX (sampel terfilter)
