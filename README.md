@@ -91,3 +91,14 @@ Ekstrak terbanyak: `.xml` 2.597 file, `.webp` 801 file, `.png` 85 file,
 > hanya disimpan lokal di perangkat pada folder
 > `Download/AlightMotion_5.0.273.1028425_bongkar/` dan tidak diunggah
 > ke repo publik ini.
+
+
+## Analisis mesin (dari dekompilasi DEX)
+
+Laporan tambahan ada di `analisis/`:
+- `analisis/rumus_blend_dari_dex.md`: 29 `BlendingMode` → id XML, `usesBackingStore`, shader `com.alightcreative.blend.*`, rumus GLSL, dan `glBlendFunc` eksak (`WzY.P`).
+- `analisis/mesin_render_dex.md`: sintesis `SceneRenderingKt`, `SceneElementRenderingKt`, `WzY.P`, `ColorKt`, `KeyableKt`, `CubicBezierEasing`, `EasingUtilsKt`, `ExportParams`, `SceneExporterKt`.
+
+Catatan koreksi: `WzY.j` adalah enum `Normal/Erase`, bukan compositor utama; compositor GL utama ada di `WzY.P`.
+
+Repo ini hanya dokumentasi/inventaris; **tidak ada file aplikasi (`.apk/.dex/.so`) maupun asset aplikasi yang diunggah**.

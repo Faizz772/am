@@ -67,8 +67,15 @@ Sumber: `/storage/emulated/0/Download/AlightMotion_5.0.273.1028425_bongkar/base`
 | visibility | 11 |
 | mask | 10 |
 
+## Dokumen dari dekompilasi DEX
+- `rumus_blend_dari_dex.md`: pemetaan 29 `BlendingMode` ke id XML, `usesBackingStore`, shader `com.alightcreative.blend.*`, serta rumus GLSL dan `glBlendFunc` eksak (`WzY.P`).
+- `mesin_render_eksport_dari_dex.md`: sintesis `SceneRenderingKt`, `SceneElementRenderingKt`, `WzY.P`, `ColorKt`, `KeyableKt`, `CubicBezierEasing`, `EasingUtilsKt`, `ExportParams`, `SceneExporterKt`.
+
+Catatan koreksi: `WzY.j` adalah enum `Normal/Erase`, bukan compositor utama; compositor GL utama ada di `WzY.P`.
+
 ## Catatan
 - `daftar_effect.csv`: satu baris per effect (id, kategori, tag, param, shader/pass/script).
 - `parameter_effect.csv`: satu baris per parameter effect (default/min/max/step/choices).
 - `preset_ringkasan.md`: ringkasan preset XML (effect yang dipakai + keyframe/easing).
 - `kurva_easing_ringkasan.md`: ringkasan aset terkait kurva/easing yang ditemukan di bundle.
+- Ini analisis statis dari file yang sudah diekstrak; nama internal banyak yang ter-obfuscate (`WzY.P*`, dll).
